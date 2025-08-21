@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: rgba(201, 238, 220, 0.116);
+    color: rgb(0, 0, 0);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #333;
+    color: white;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* About Section */
+.about {
+    background-color: #fff;
+    color: black;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Services */
+.services {
+    background-color: rgb(235, 236, 236);
+    color: black;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.card-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* makes it stack on small screens */
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1 1 250px; /* responsive width */
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    min-width: 250px;
+}
+.card h3 {
+    color: blue;
+    margin-bottom: 10px;
+}
+
+/* Gallery */
+.gallery {
+    margin: 40px 20px;
+    text-align: center;
+}
+
+.gallery h2, .gallery h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.gallery-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Section */
+.contact {
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    max-width: 700px;
+    margin: 30px auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.contact h3 {
+    color: blue;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.contact p {
+    color: black;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact form {
+    margin-top: 15px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.contact button {
+    background: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.contact button:hover {
+    background: darkblue;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: rgb(7, 153, 15);
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* -------------------
+   RESPONSIVE DESIGN
+------------------- */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    header p {
+        font-size: 1rem;
+    }
+    .card-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        max-width: 90%;
+    }
+    .gallery h2, .gallery h3 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    header h1 {
+        font-size: 1.2rem;
+    }
+    .about, .services, .contact {
+        padding: 15px;
+    }
+    .gallery-row {
+        grid-template-columns: 1fr;
+    }
+    .card {
+        min-width: 100%;
+    }
+}
